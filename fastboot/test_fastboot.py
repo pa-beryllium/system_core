@@ -22,6 +22,8 @@ import subprocess
 import unittest
 
 
+import utils.transport
+import utils.session
 class DevicesTest(unittest.TestCase):
     """Tests for `fastboot devices`."""
 
